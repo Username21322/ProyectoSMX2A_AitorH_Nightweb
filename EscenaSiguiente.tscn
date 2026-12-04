@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://3vef4crqdqhw"]
+
+[ext_resource type="Script" uid="uid://ctwnotecava6a" path="res://escena_siguiente.gd" id="1_whsv6"]
+
+[node name="Node2D" type="Node2D" unique_id=895915170]
+script = ExtResource("1_whsv6")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=484015128]
+offset_right = 1149.0
+offset_bottom = 653.0
+color = Color(1, 0.21176471, 1, 1)
+
+[node name="Mesa" type="ColorRect" parent="." unique_id=1280721863]
+offset_top = 301.0
+offset_right = 1145.0
+offset_bottom = 652.0
+
+[node name="Papel" type="ColorRect" parent="." unique_id=1601241635]
+offset_left = 712.0
+offset_top = 179.0
+offset_right = 1053.0
+offset_bottom = 414.0
+color = Color(0.7016195, 0.18893671, 0.7623996, 1)
+
+[node name="Interfaz" type="CanvasLayer" parent="." unique_id=2008538229]
+
+[node name="HojaOverlay" type="ColorRect" parent="Interfaz" unique_id=1593208119]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5647059)
+
+[node name="Documento" type="ColorRect" parent="Interfaz/HojaOverlay" unique_id=2081876945]
+layout_mode = 0
+offset_left = 320.0
+offset_top = 65.0
+offset_right = 796.0
+offset_bottom = 560.0
+color = Color(0.28118682, 0.28118688, 0.28118682, 1)
+
+[node name="Label" type="Label" parent="Interfaz/HojaOverlay/Documento" unique_id=360827548]
+layout_mode = 0
+offset_left = 182.0
+offset_top = 78.0
+offset_right = 413.0
+offset_bottom = 308.0
+text = "Buenos diuas
+"
+
+[connection signal="gui_input" from="Papel" to="." method="_on_papel_gui_input"]
+[connection signal="gui_input" from="Interfaz/HojaOverlay" to="." method="_on_hoja_overlay_gui_input"]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cy4j3qaadowxk"
+path="res://.godot/imported/Sonido ambiente+PostDeathSong.mp3-27c9d63ed1df89868ca410a199c5d44b.mp3str"
+
+[deps]
+
+source_file="res://Sonido ambiente+PostDeathSong.mp3"
+dest_files=["res://.godot/imported/Sonido ambiente+PostDeathSong.mp3-27c9d63ed1df89868ca410a199c5d44b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

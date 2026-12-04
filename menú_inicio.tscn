@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://dm5a1wtxrioo0"]
+
+[ext_resource type="Script" uid="uid://bhaw3gdxf5twa" path="res://menú_inicio.gd" id="1_wd6yl"]
+[ext_resource type="AudioStream" uid="uid://cy4j3qaadowxk" path="res://Sonido ambiente+PostDeathSong.mp3" id="2_d2be7"]
+
+[node name="Menú_Inicio" type="Control" unique_id=1290410262]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_right = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wd6yl")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=696133424]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.59375
+anchor_bottom = 0.5972222
+offset_right = 476.0
+offset_bottom = 260.0
+color = Color(0.41598046, 0.41598046, 0.41598028, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1082708327]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.37413195
+anchor_bottom = 0.35185185
+offset_right = 725.0
+offset_bottom = 428.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1917446681]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+text = "I_Nightweb_p"
+horizontal_alignment = 1
+
+[node name="Boton_Nuevo_Juego" type="Button" parent="VBoxContainer" unique_id=1589783601]
+layout_mode = 2
+text = "Nuevo Juego"
+
+[node name="BotonSalir" type="Button" parent="VBoxContainer" unique_id=619660256]
+layout_mode = 2
+text = "Salir"
+
+[node name="MusicaMenu" type="AudioStreamPlayer" parent="." unique_id=456536579]
+stream = ExtResource("2_d2be7")
+volume_db = -2.916
+parameters/looping = true
